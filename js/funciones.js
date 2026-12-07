@@ -1,3 +1,4 @@
+// Rama natalia: cambio hecho con la extension de VS Code
 
 var LLAVE_USUARIOS = 'usuariosBoda';
 var LLAVE_SESION = 'sesionBoda';
